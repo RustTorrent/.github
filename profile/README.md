@@ -1,8 +1,6 @@
-<a href="https://rusttorrent.com"><img src="https://raw.githubusercontent.com/RustTorrent/.github/main/profile/logo.png" width="60" height="60" alt="RustTorrent"></a>
+[![RustTorrent](https://raw.githubusercontent.com/RustTorrent/.github/main/profile/header.svg)](https://rusttorrent.com/)
 
-# RustTorrent
-
-Start watching a video while it downloads. RustTorrent is a native Windows torrent client built in Rust, with a player that reads verified pieces from your disk.
+**Watch a video while it downloads.** RustTorrent is a native Windows client written in Rust. Choose a file, jump to a scene and let the player request the pieces it needs.
 
 **[Download for Windows](https://github.com/RustTorrent/desktop/releases/latest)** · [Visit rusttorrent.com](https://rusttorrent.com/) · [View the source](https://github.com/RustTorrent/desktop) · [Release history](https://rusttorrent.com/releases/)
 
