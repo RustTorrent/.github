@@ -2,7 +2,7 @@
 
 **Watch a video while it downloads.** RustTorrent is a native Windows client written in Rust. Choose a file, jump to a scene and let the player request the pieces it needs.
 
-**[Download for Windows](https://github.com/RustTorrent/desktop/releases/latest)** · [Visit rusttorrent.com](https://rusttorrent.com/) · [View the source](https://github.com/RustTorrent/desktop) · [Release history](https://rusttorrent.com/releases/)
+**[Download for Windows](https://rusttorrent.com/download/)** · [Visit rusttorrent.com](https://rusttorrent.com/) · [View the source](https://github.com/RustTorrent/desktop) · [Release history](https://rusttorrent.com/releases/)
 
 [![RustTorrent on Windows showing file selection, download folders and the transfer menu](https://raw.githubusercontent.com/RustTorrent/desktop/main/docs/screenshots/windows-library.png)](https://rusttorrent.com/features/)
 
